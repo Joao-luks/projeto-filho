@@ -1,21 +1,125 @@
 @charset "UTF-8";
 
+@font-face {
+    font-family: 'Barriecito';
+    src: url(font/Barriecito/Barriecito-Regular.ttf) format('truetype');
+    font-display: swap;
+}
+@font-face {
+    font-family:'Emilys_Candy' ;
+    src: url(font/Emilys_Candy/EmilysCandy-Regular.ttf) format('truetype');
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Pacifico';
+    src: url(font/Pacifico/Pacifico-Regular.ttf) format('truetype');
+}
+
 :root {
-    
+    --cor1: #4FDBBE;
+    --cor2: #0f132e;
+    --cor3: #DBD74F;
+
+    --font1:'Barriecito', cursive;
+    --font2:'Emilys_Candy', arial , sans-serif;
+    --font3:'Pacifico', cursive;
+
 }
 
 *{
     margin: 0px;
     padding: 0px;
+    border: 0px;
 }
 
+a{
+    color: var(--cor1);
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
 header {
-    background-color: black;
-    color: white;
+    background-color: var(--cor2);
+    color: var(--cor1);
+    text-align: center;
+    padding-top: 1.5em;
+    display: block;
+    width: 100%;
+}
+
+header > h1 {
+    font-family: var(--font1);
+    padding-bottom: 0.4em;
+    font-size: 9vw;
+    font-variant: small-caps;
+}
+header > p {
+    font-family: var(--font1);
+    padding-bottom: 1.5em;
+    font-size: 3vw;
+}
+
+
+.musica {
+    padding-top: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+main > section > p {
+    padding-bottom: 2.3em;
+}
+
+#foto1 {
+    background-image: url(img/beeb1.jpeg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+#foto2 {
+    background-image: url(img/bebe2.jpeg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+#foto3 {
+    background-image: url(img/bebe3.jpeg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+section.fotim{
+    min-height: 80vh;
+    box-shadow: inset 1px 1px 3px 3px rgba(0, 0, 0, 0.445);
+}
+section.fotim > p {
+    font-family: var(--font3);
+    text-shadow: 2px 2px 2px black;
+    font-size: 7vw;
+    color: var(--cor3);  
+    background-color: rgba(0, 0, 0, 0.349);
+    display: inline-block;
+    padding: 10px;
+    margin: 30vh 20px;
+    border-radius: 10px;
+     }
+section.fotim2 > p {
+    font-family:var(--font2) ;
+    font-size: 6vw;
+    display: inline-block;
+    padding-top: 10vh;
+    padding-bottom: 10vh;
+    padding-left: 5vw;
+    text-indent: 10px;
 }
 
 
 footer {
-    background-color: black;
-    color: white;
+    background-color: var(--cor2);
+    color: var(--cor1);
+    text-align: center;
+}
+
+footer > p {
+    font-family: var(--font2);
+    font-size: 3.3vw;
+    padding: 4px;
 }
